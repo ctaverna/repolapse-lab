@@ -1,0 +1,37 @@
+{
+  "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+  "hard": {
+    "exit_code_0": "ok",
+    "no_escape_sequences": "ok",
+    "format": "ok",
+    "frames_numbered_from_1": "ok",
+    "total_commits": "ok",
+    "commit_index_non_decreasing": "ok",
+    "last_frame_is_last_commit": "ok",
+    "last_frame_hash_and_date": "ok",
+    "scale_present": "ok",
+    "scale_never_decreases": "ok",
+    "scale_step_max_25pct": "ok",
+    "floors_equal_ceil_files_over_scale": "ok",
+    "last_frame_files_sum": "ok",
+    "summary_total": "ok",
+    "summary_authors_match_shortlog": "ok"
+  },
+  "soft": {
+    "summary_order": "ok",
+    "buildings_12_to_30": "ok",
+    "billboard_max_10": "ok",
+    "frames_equal_duration_x_fps": "ok"
+  },
+  "info": {
+    "seconds": 1.1,
+    "stderr_tail": "",
+    "frames": 720,
+    "scale_first_last": [
+      1.0,
+      25.0
+    ],
+    "buildings_last_frame": 18
+  },
+  "passed": true
+}

@@ -1,0 +1,33 @@
+{
+  "model": "mistral.mistral-large-3-675b-instruct",
+  "run": "mistral-2",
+  "started": "2026-12-03T23:39:35+00:00",
+  "seconds": 773,
+  "stop_reason": "finished",
+  "exit_code": 0,
+  "cost_usd": 0.7673,
+  "pi_cost_usd": 0.7673,
+  "tokens": {
+    "input": 1449236,
+    "output": 28445,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "responses": 53,
+  "tool_calls": 52,
+  "tool_errors": 12,
+  "model_errors": [],
+  "files": [
+    "README.md",
+    "skyline.py"
+  ],
+  "skyline_lines": 559,
+  "check": {
+    "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+    "hard": {
+      "runs": "FAIL: timeout after 300s"
+    },
+    "soft": {},
+    "info": {}
+  }
+}

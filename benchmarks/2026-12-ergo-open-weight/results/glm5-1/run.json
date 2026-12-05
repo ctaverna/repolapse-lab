@@ -1,0 +1,62 @@
+{
+  "model": "zai.glm-5",
+  "run": "glm5-1",
+  "started": "2026-12-04T00:50:06+00:00",
+  "seconds": 1242,
+  "stop_reason": "budget",
+  "exit_code": 143,
+  "cost_usd": 5.1614,
+  "pi_cost_usd": 5.1614,
+  "tokens": {
+    "input": 5066361,
+    "output": 29710,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "responses": 109,
+  "tool_calls": 109,
+  "tool_errors": 1,
+  "model_errors": [],
+  "files": [
+    "README.md",
+    "skyline.py"
+  ],
+  "skyline_lines": 714,
+  "check": {
+    "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+    "hard": {
+      "exit_code_0": "ok",
+      "no_escape_sequences": "ok",
+      "format": "ok",
+      "frames_numbered_from_1": "ok",
+      "total_commits": "ok",
+      "commit_index_non_decreasing": "ok",
+      "last_frame_is_last_commit": "ok",
+      "last_frame_hash_and_date": "ok",
+      "scale_present": "ok",
+      "scale_never_decreases": "ok",
+      "scale_step_max_25pct": "FAIL: max step x1.25",
+      "floors_equal_ceil_files_over_scale": "ok",
+      "last_frame_files_sum": "ok",
+      "summary_total": "ok",
+      "summary_authors_match_shortlog": "ok"
+    },
+    "soft": {
+      "summary_order": "ok",
+      "buildings_12_to_30": "ok",
+      "billboard_max_10": "ok",
+      "frames_equal_duration_x_fps": "FAIL: 13270 vs 720"
+    },
+    "info": {
+      "seconds": 9.1,
+      "stderr_tail": "",
+      "frames": 13270,
+      "scale_first_last": [
+        1.0,
+        179.5
+      ],
+      "buildings_last_frame": 22
+    },
+    "passed": false
+  }
+}

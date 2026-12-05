@@ -1,0 +1,13 @@
+{
+  "model": "claude-opus-5-5",
+  "harness": "Claude Code (the author's subscription), not pi",
+  "round": 2,
+  "started": "2026-12-04T10:28:36Z",
+  "finished": "2026-12-04T10:47:12Z",
+  "minutes": 19,
+  "tokens": {"input": 124, "output": 95749, "cacheRead": 7203116, "cacheWrite": 150942},
+  "price_usd_per_million": {"input": 4.00, "output": 20.00, "cacheRead": 0.20, "cacheWrite_1h": 8.00},
+  "cost_usd": 4.56,
+  "source": "modelUsage in Claude Code's JSON log; priced at Anthropic list price, which reproduces Claude Code's own costUSD to the cent",
+  "check": "check.json, run on 2026-12-05 with harness/check_plain.py on this skyline.py"
+}

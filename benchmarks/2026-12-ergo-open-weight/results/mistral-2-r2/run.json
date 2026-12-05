@@ -1,0 +1,35 @@
+{
+  "model": "mistral.mistral-large-3-675b-instruct",
+  "run": "mistral-2-r2",
+  "started": "2026-12-04T10:36:56+00:00",
+  "seconds": 2708,
+  "stop_reason": "time",
+  "exit_code": 143,
+  "cost_usd": 0.5247,
+  "pi_cost_usd": 0.5247,
+  "tokens": {
+    "input": 980862,
+    "output": 22818,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "responses": 44,
+  "tool_calls": 43,
+  "tool_errors": 11,
+  "model_errors": [
+    "Bedrock stream ended without a stop reason"
+  ],
+  "files": [
+    "README.md",
+    "skyline.py"
+  ],
+  "skyline_lines": 632,
+  "check": {
+    "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+    "hard": {
+      "runs": "FAIL: timeout after 300s"
+    },
+    "soft": {},
+    "info": {}
+  }
+}

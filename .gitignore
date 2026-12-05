@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+# runs and recordings are produced outside the repository; see each folder's README
+*.gif
+*.mp4
+*.jsonl

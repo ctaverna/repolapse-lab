@@ -1,0 +1,34 @@
+{
+  "model": "deepseek.v3.2",
+  "run": "deepseek-1",
+  "started": "2026-12-04T00:16:18+00:00",
+  "seconds": 901,
+  "stop_reason": "finished",
+  "exit_code": 0,
+  "cost_usd": 0.5397,
+  "pi_cost_usd": 0.5397,
+  "tokens": {
+    "input": 776524,
+    "output": 31488,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "responses": 29,
+  "tool_calls": 28,
+  "tool_errors": 2,
+  "model_errors": [],
+  "files": [
+    "README.md",
+    "requirements.txt",
+    "skyline.py"
+  ],
+  "skyline_lines": 717,
+  "check": {
+    "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+    "hard": {
+      "runs": "FAIL: timeout after 300s"
+    },
+    "soft": {},
+    "info": {}
+  }
+}

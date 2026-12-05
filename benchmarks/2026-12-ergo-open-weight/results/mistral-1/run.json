@@ -1,0 +1,40 @@
+{
+  "model": "mistral.mistral-large-3-675b-instruct",
+  "run": "mistral-1",
+  "started": "2026-12-03T23:19:28+00:00",
+  "seconds": 972,
+  "stop_reason": "finished",
+  "exit_code": 0,
+  "cost_usd": 0.5486,
+  "pi_cost_usd": 0.5486,
+  "tokens": {
+    "input": 977739,
+    "output": 39803,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "responses": 28,
+  "tool_calls": 50,
+  "tool_errors": 10,
+  "model_errors": [],
+  "files": [
+    "README.md",
+    "skyline.py"
+  ],
+  "skyline_lines": 848,
+  "check": {
+    "cmd": "uv run skyline.py go --duration 60 --fps 12 --plain --until 2012-03-29",
+    "hard": {
+      "exit_code_0": "ok",
+      "no_escape_sequences": "ok",
+      "format": "ok",
+      "has_frames_and_summary": "FAIL: 0 frames, summary=False"
+    },
+    "soft": {},
+    "info": {
+      "seconds": 0.6,
+      "stderr_tail": "Installed 4 packages in 92ms\n",
+      "frames": 0
+    }
+  }
+}
