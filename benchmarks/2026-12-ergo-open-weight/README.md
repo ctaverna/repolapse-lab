@@ -1,7 +1,7 @@
 # Ergo and four open-weight rivals build the same city (December 2026)
 
-The kit behind the article *"Five open-weight models, one challenge: turn 40 years of Git history
-into a city. Watch what Amazon's Ergo built"* (link added on publication). Everything needed to
+The kit behind the article [*"Amazon Ergo vs 4 open-weight rivals: watch them build a city from git
+logs"*](https://ctaverna.github.io/ergo-skyline/). Everything needed to
 check the numbers or run the test again: the brief, the review messages, the harness, the
 checker, and what every model left behind.
 
