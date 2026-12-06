@@ -96,6 +96,12 @@ neither confirms nor contradicts Amazon's comparison.
 - **Recording** ([`harness/record.sh`](harness/record.sh)): [VHS](https://github.com/charmbracelet/vhs),
   120×40 terminal (FontSize 16, 1250×800), the same command for everyone:
   `uv run skyline.py go --until 2012-03-29 --duration 60`.
+- **Code analysis** ([`harness/code_quality.py`](harness/code_quality.py)): static measures of every program,
+  none of them executed. ruff 0.17.6 with a fixed rule set, its findings split into cosmetic
+  (whitespace, old typing syntax), likely defects (undefined or unused names, unused loop
+  variables, blind or bare excepts) and the rest; radon for lines, cyclomatic complexity and
+  maintainability index; and a count of functions, type hints, docstrings and tests. It needs
+  only [uv](https://docs.astral.sh/uv/): `cd harness && uv run code_quality.py`.
 
 ## Round 2: the review
 
@@ -114,6 +120,7 @@ harness/
   run_one.py               one run: fresh folder, pi, watchdog, checker, run.json
   check_plain.py           the checker
   costs.py                 recompute every cost from the token counts
+  code_quality.py          static analysis of every program (ruff, radon)
   compose_review.py        the review message, for runs outside pi (Opus)
   record.sh, record.tape.tmpl   the 120x40 recording
   pi-models.json           pi's model catalogue additions
